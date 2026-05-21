@@ -1,0 +1,59 @@
+{
+  "name": "ContactList",
+  "type": "object",
+  "properties": {
+    "organization": {
+      "type": "string",
+      "description": "Contact's organization or company"
+    },
+    "first_name": {
+      "type": "string",
+      "description": "Contact's first name"
+    },
+    "last_name": {
+      "type": "string",
+      "description": "Contact's last name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Contact's email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Contact's phone number"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "volunteer_signup",
+        "manual",
+        "csv_import",
+        "email_upload"
+      ],
+      "description": "How this contact was added"
+    },
+    "volunteer_id": {
+      "type": "string",
+      "description": "VPNC volunteer ID if applicable"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional tags (e.g. event names)"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Any additional notes"
+    },
+    "opted_out": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the contact has opted out of emails"
+    }
+  },
+  "required": [
+    "email"
+  ]
+}

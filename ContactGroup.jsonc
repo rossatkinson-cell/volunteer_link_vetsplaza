@@ -1,0 +1,28 @@
+{
+  "name": "ContactGroup",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Group name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Optional description of this group"
+    },
+    "contact_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of contact IDs in this group"
+    },
+    "color": {
+      "type": "string",
+      "description": "Color label for this group (e.g. blue, green)"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

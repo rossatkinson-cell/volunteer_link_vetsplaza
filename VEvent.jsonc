@@ -1,0 +1,47 @@
+{
+  "name": "VEvent",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Event name, e.g. 'Memorial Day Weekend 2026'"
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description of the event"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "draft",
+        "archived"
+      ],
+      "default": "draft",
+      "description": "Whether this event is live, in draft, or archived"
+    },
+    "start_date": {
+      "type": "string",
+      "description": "Event start date (display string, e.g. 'May 21, 2026')"
+    },
+    "end_date": {
+      "type": "string",
+      "description": "Event end date (display string)"
+    },
+    "event_time": {
+      "type": "string",
+      "description": "Event time display string, e.g. '10:00 AM \u2013 3:00 PM'"
+    },
+    "schedule": {
+      "type": "object",
+      "description": "JSON schedule: { 'Day Label': { 'Role Name': { times: [...], limit: N } } }"
+    },
+    "role_descriptions": {
+      "type": "object",
+      "description": "Per-role descriptions: { 'Role Name': { icon: '\ud83c\udf54', short: '...', detail: '...' } }"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

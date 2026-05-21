@@ -1,0 +1,45 @@
+{
+  "name": "MailMergeLog",
+  "type": "object",
+  "properties": {
+    "subject": {
+      "type": "string",
+      "description": "Email subject used"
+    },
+    "body_template": {
+      "type": "string",
+      "description": "The body template used"
+    },
+    "sent_at": {
+      "type": "string",
+      "description": "ISO timestamp when the merge was sent"
+    },
+    "recipient_count": {
+      "type": "number",
+      "description": "Number of recipients targeted"
+    },
+    "sent_count": {
+      "type": "number",
+      "description": "Number successfully sent"
+    },
+    "failed_count": {
+      "type": "number",
+      "description": "Number that failed"
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "Per-recipient result: [{email, name, status, error}]"
+    },
+    "sent_by": {
+      "type": "string",
+      "description": "Email of admin who sent it"
+    }
+  },
+  "required": [
+    "subject",
+    "sent_at"
+  ]
+}

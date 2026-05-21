@@ -1,0 +1,46 @@
+{
+  "name": "EmailLog",
+  "type": "object",
+  "properties": {
+    "volunteer_id": {
+      "type": "string",
+      "description": "The volunteer's VPNC ID"
+    },
+    "email": {
+      "type": "string",
+      "description": "Recipient email address"
+    },
+    "first_name": {
+      "type": "string",
+      "description": "Recipient first name"
+    },
+    "last_name": {
+      "type": "string",
+      "description": "Recipient last name"
+    },
+    "email_type": {
+      "type": "string",
+      "enum": [
+        "confirmation",
+        "reminder_14days",
+        "reminder_7days",
+        "reminder_1day",
+        "reminder_10min",
+        "post_shift_thanks"
+      ],
+      "description": "Type of email sent"
+    },
+    "sent_at": {
+      "type": "string",
+      "description": "ISO timestamp when the email was sent"
+    },
+    "shift_date": {
+      "type": "string",
+      "description": "The date of the volunteer's earliest upcoming shift"
+    }
+  },
+  "required": [
+    "volunteer_id",
+    "email_type"
+  ]
+}

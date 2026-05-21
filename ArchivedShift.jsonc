@@ -1,0 +1,51 @@
+{
+  "name": "ArchivedShift",
+  "type": "object",
+  "properties": {
+    "volunteer_id": {
+      "type": "string",
+      "description": "The volunteer's unique ID (e.g., VPNC-1234)"
+    },
+    "first_name": {
+      "type": "string",
+      "description": "Volunteer's first name"
+    },
+    "last_name": {
+      "type": "string",
+      "description": "Volunteer's last name"
+    },
+    "event": {
+      "type": "string",
+      "description": "The event this shift belonged to (e.g., Memorial Day Weekend 2026)"
+    },
+    "date": {
+      "type": "string",
+      "description": "The date of the shift"
+    },
+    "role": {
+      "type": "string",
+      "description": "The volunteer role"
+    },
+    "timeslot": {
+      "type": "string",
+      "description": "The time slot"
+    },
+    "hours": {
+      "type": "number",
+      "description": "Duration of the shift in hours"
+    },
+    "checked_in": {
+      "type": "boolean",
+      "description": "Whether the volunteer checked in for this shift"
+    },
+    "archived_date": {
+      "type": "string",
+      "description": "ISO timestamp when the shift was archived"
+    }
+  },
+  "required": [
+    "volunteer_id",
+    "date",
+    "role"
+  ]
+}
